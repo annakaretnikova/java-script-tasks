@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интерактивный сайт для изучения JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Интерактивный сайт для изучения JavaScript</h1>
+  <p class="hint">Практические задания. Нажмите «Запустить», чтобы выполнить задание.</p>
+
+  <section class="panel">
+    <h2>Статистика</h2>
+    <p>Всего заданий: <span id="stat-total">0</span></p>
+    <p>Выполнено: <span id="stat-solved">0</span></p>
+    <p>Процент: <span id="stat-percent">0%</span></p>
+    <button id="resetProgress">Сбросить прогресс</button>
+  </section>
+
+  <section class="panel">
+    <h2>Список заданий</h2>
+    <div id="tasksList" class="grid"></div>
+  </section>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <button id="modalClose" class="modal-close">x</button>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc" class="hint"></p>
+      <div id="modalResult" class="result"></div>
+      <div class="row">
+        <button id="runBtn">Запустить</button>
+        <button id="closeBtn">Закрыть</button>
+      </div>
+      <p id="modalMessage" class="message"></p>
+    </div>
+  </div>
+
+  <script src="tasks/theme1.js"></script>
+  <script src="tasks/theme2.js"></script>
+  <script src="tasks/theme3.js"></script>
+  <script src="tasks/theme4.js"></script>
+  <script src="tasks/theme5.js"></script>
+  <script src="tasks/theme6.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
